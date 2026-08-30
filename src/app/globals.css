@@ -79,3 +79,22 @@ body { background: var(--bg); color: var(--ink); transition: background-color 0.
   .text-loop, .mem-row { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Skip link — visible only on keyboard focus (WCAG 2.4.1) */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  background: #4cb949;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 12px;
+}
