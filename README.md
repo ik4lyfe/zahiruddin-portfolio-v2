@@ -10,7 +10,7 @@ Bukan "budak tech" portfolio — positioning: **Ops & Business professional deng
 | | |
 |---|---|
 | Nama | Muhammad Zahiruddin bin Zaki (ZZ) |
-| Lokasi | Kuantan, Malaysia |
+| Lokasi | Seri Kembangan, Malaysia |
 | Email | zahey97@gmail.com |
 | LinkedIn | linkedin.com/in/zahiruddin-zaki |
 | GitHub | github.com/ik4lyfe |
@@ -23,7 +23,7 @@ Bukan "budak tech" portfolio — positioning: **Ops & Business professional deng
 
 - **URL:** https://zahiruddinzaki.my (apex) + https://www.zahiruddinzaki.my
 - **Hosting:** Cloudflare Pages — project `zahiruddin-portfolio`
-- **Deploy:** GitHub Actions → `wrangler pages deploy --branch=main` (push ke `main` auto-deploy)
+- **Deploy:** GitHub Actions → `wrangler pages deploy --branch=main` (push ke `main` auto-deploy). `npm run build` cuma salin `site/` ke `out/`
 - **DNS:** NS kat Cloudflare (saanvi/andy.ns.cloudflare.com). Apex = CNAME `@` → `zahiruddin-portfolio.pages.dev` (proxied, flatten). www = A records proxied.
 
 ## Struktur Repo
@@ -31,6 +31,10 @@ Bukan "budak tech" portfolio — positioning: **Ops & Business professional deng
 ```
 zahiruddin-portfolio-v2/
 ├── README.md
+├── site/                             ← laman sebenar (HTML statik, edit terus di sini)
+│   ├── index.html                    ← semua halaman: Work, About, CV, Write to me
+│   ├── cv/                           ← PDF CV untuk muat turun
+│   └── _headers, _redirects          ← tetapan Cloudflare Pages
 ├── docs/
 │   ├── 01-implementation-plan.md     ← plan pembangunan (phases, tasks, stack)
 │   └── 02-positioning.md             ← positioning rules + narrative
@@ -49,6 +53,7 @@ zahiruddin-portfolio-v2/
 - [x] Fasa brainstorming (2026-08-14) — positioning, cerita, palette, structure
 - [x] Implementation plan + raw content disimpan di repo ini
 - [x] Build site — Next.js static export, 7 pages + 404
+- [x] Bina semula (2026-12-30) — konsep buku borang salinan karbon, HTML statik dalam `site/`, tanpa framework
 - [x] Deploy Cloudflare Pages (2026-08-14)
 - [x] Custom domain zahiruddinzaki.my LIVE (2026-08-15 — apex CNAME + www)
 - [ ] Vision analysis Pearl reference (tunggu credit)
